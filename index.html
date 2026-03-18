@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinner for Gek Lia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+    <main class="card">
+      <p class="eyebrow">Post-work mission</p>
+      <h1>Gek Lia, skipping meals is not the plot twist we want.</h1>
+      <p class="intro">
+        You work hard, disappear through the day, and then act like food is optional.
+        It is absolutely not. So here is a better idea: let&apos;s eat somewhere nice after work.
+      </p>
+
+      <section class="health-note">
+        <h2>This is me being caring, not dramatic</h2>
+        <p>
+          Missing meals too often can leave you tired, moody, and running on fumes.
+          I&apos;d rather see you fed, smiling, and enjoying a good meal with me.
+        </p>
+      </section>
+
+      <section class="invite-panel">
+        <div class="question-wrap">
+          <p class="question">Will you have dinner with me after work?</p>
+          <p class="subquestion" id="statusText">Choose your preferred version of yes.</p>
+        </div>
+
+        <div class="options-grid" id="optionButtons">
+          <button class="choice choice-yes" data-choice="ramen">Yes, let&apos;s get ramen</button>
+          <button class="choice choice-yes" data-choice="satay">Yes, let&apos;s get satay</button>
+          <button class="choice choice-yes" data-choice="dessert">Yes, but only if dessert happens too</button>
+          <button class="choice choice-no" id="noButton" type="button">No</button>
+        </div>
+      </section>
+
+      <section class="result hidden" id="resultCard" aria-live="polite">
+        <p class="result-label">Reservation energy unlocked</p>
+        <h2 id="resultTitle">Perfect. Dinner date secured.</h2>
+        <p id="resultMessage">
+          That was the correct and well-nourished decision.
+        </p>
+        <button class="plan-button" id="planButton" type="button">Pick another delicious yes</button>
+      </section>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
